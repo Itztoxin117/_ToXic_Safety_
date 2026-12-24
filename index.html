@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TOXIC · Digital Safety</title>
+<meta name="claude:search" content="TOXIC digital safety page in English and Hindi with a green Matrix-style falling-text background. It covers scam warning signs and official account appeal routes, with Telegram and Instagram contact buttons.">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#040704;--card:rgba(9,18,11,.9);--ink:#eefcf0;--dim:#a5b8a8;--g:#2bff3f;--line:#1c4a26;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.6 Rajdhani,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;opacity:.5}
+header,main,footer{position:relative;max-width:680px;margin:auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:3;display:flex;gap:8px;align-items:center;justify-content:space-between;background:rgba(4,7,4,.94);padding:10px 14px;border-bottom:1px solid var(--line)}
+.logo{font-family:'Noto Sans Math','Noto Sans Egyptian Hieroglyphs',sans-serif;color:var(--g);font-size:1.15rem;white-space:pre;text-shadow:0 0 10px var(--g)}
+h1,h2{font-family:Orbitron,Rajdhani,sans-serif;line-height:1.25}
+h1{font-size:clamp(2.1rem,10vw,3.4rem);margin:56px 0 14px}h1 em{display:block;font-style:normal;color:var(--g)}
+h2{font-size:1.5rem;margin:56px 0 14px}p{color:var(--dim)}
+.btn,button{display:inline-block;font:700 .95rem Rajdhani,sans-serif;padding:11px 18px;border-radius:8px;border:1px solid var(--g);background:var(--g);color:#031005;text-decoration:none;cursor:pointer}
+.alt,button{background:transparent;color:var(--g)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.card,details{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--g);border-radius:12px;padding:18px;margin:12px 0}
+.card b{display:block;font-size:1.1rem}.card p{margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.grid button{background:var(--card);border-color:var(--line);color:var(--ink);padding:20px 8px}
+summary{cursor:pointer;font-weight:700}
+footer{padding:48px 18px 90px;color:var(--dim)}
+.float{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:4;border-radius:40px;box-shadow:0 0 18px var(--g)}
+.logo{font:900 1.6rem Orbitron,sans-serif;letter-spacing:.18em}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 80% 10%,rgba(43,255,63,.16),transparent 55%),radial-gradient(circle at 0 90%,rgba(0,220,170,.12),transparent 50%)}
+h1{font-weight:900;text-shadow:0 2px 14px #000}h1 em{text-shadow:0 0 22px var(--g)}
+h2{color:var(--g);background:linear-gradient(90deg,rgba(43,255,63,.24),rgba(4,7,4,.85));border-left:5px solid var(--g);border-radius:6px;padding:12px 14px;text-shadow:0 0 12px rgba(43,255,63,.8)}
+.card b{color:var(--g);font-size:1.25rem}summary{color:var(--g)}
+.card,details{box-shadow:0 0 18px rgba(43,255,63,.1)}
+p{color:#c4d8c7}
+.logo{color:var(--g)}i{font-style:normal}.logo i,h1 i,h2 i,.card i{color:#ff3348;text-shadow:0 0 12px #ff3348}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid #ff3348;background:var(--card);border-radius:30px;padding:6px 14px}
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<header><span class="logo"><i>TOX</i>IC</span><span style="display:flex;gap:6px"><button id="lang">हिन्दी</button><a class="btn" href="#contact">Contact</a></span></header>
+<main id="app"></main>
+<footer><span class="logo"><i>TOX</i>IC</span><p id="foot"></p></footer>
+<a class="btn float" href="https://t.me/toxicxx117" target="_blank" rel="noopener">Telegram ↗</a>
+<script>
+/* ===== यहाँ से TEXT EDIT करें: हर line में ['English','हिंदी'] ===== */
+const TG='https://t.me/toxicxx117', IG='https://instagram.com/_toxicxx117_';
+const HERO=[['Your digital','आपकी डिजिटल'],['<i>safety</i> first','<i>सुरक्षा</i> सबसे पहले'],['Help with account appeals, fake profiles and scam awareness. Honest process, no false promises.','Account appeal, fake profile और scam से जुड़ी मदद। साफ़ तरीका, कोई झूठा वादा नहीं।']];
+const SERVICES=[
+[['Account recovery guidance','Account recovery में मदद'],['Official steps to get back and secure your own account.','अपना account official तरीके से वापस पाएँ और सुरक्षित करें।']],
+[['Ban appeal help','Ban appeal में मदद'],['A clear, truthful appeal. The platform makes the decision.','साफ़ और सच्ची appeal। फ़ैसला platform का होता है।']],
+[['Fake profile reporting','Fake profile की report'],['Collect proof and report someone pretending to be you.','Proof जमा करें और आपके नाम से बनी नकली profile की report करें।']],
+[['Scam awareness','Scam से सावधानी'],['Never share OTP or passwords. Distrust “100% unban” offers.','OTP या password कभी न दें। “100% unban” वाले offers से बचें।']],
+[['Blackmail and harassment','Blackmail और परेशान करना'],['Do not pay. Save screenshots, call 1930 or report at cybercrime.gov.in.','पैसे न दें। Screenshot रखें, 1930 पर call करें या cybercrime.gov.in पर report करें।']]];
+const PLATFORMS={Instagram:['Open the app, log in and follow the appeal option shown. Do it quickly.','App में login करें और दिख रहा appeal option follow करें। देर न करें।'],Facebook:['Log in and request a review from the notice shown.','Login करें और notice से review request करें।'],WhatsApp:['Tap “Request a review” on the ban screen. Use only the official app.','Ban screen पर “Request a review” दबाएँ। सिर्फ़ official app चलाएँ।'],TikTok:['Open the notice in the app and submit an appeal.','App में notice खोलें और appeal भेजें।'],'X (Twitter)':['Log in and use the official suspended account appeal in the X Help Center.','Login करें और X Help Center से suspended account appeal भेजें।'],Telegram:['For limits, ask @SpamBot. For a banned number, email recover@telegram.org.','Limit हो तो @SpamBot से पूछें। Number ban हो तो recover@telegram.org पर email करें।'],Snapchat:['Use the locked account appeal on the official Snapchat Support site.','Snapchat Support की official site पर locked account appeal भरें।']};
+const STEPS=[['1. Tell us the problem. Never send passwords or OTPs.','1. अपनी problem बताएँ। Password या OTP कभी न भेजें।'],['2. Get the right official steps and help writing your appeal.','2. सही official steps और appeal लिखने में मदद पाएँ।'],['3. You submit it yourself. Results are not guaranteed.','3. Submit आप ख़ुद करें। Result की गारंटी नहीं है।']];
+const FAQ=[[['Is an unban guaranteed?','क्या unban पक्का है?'],['No. Only the platform can decide.','नहीं। फ़ैसला सिर्फ़ platform करता है।']],[['Are you Instagram or Meta?','क्या आप Instagram या Meta हैं?'],['No. This is an independent service, not linked to any platform.','नहीं। यह अलग service है, किसी platform से जुड़ी नहीं।']],[['Can you find someone’s private details?','क्या आप किसी की private details निकालते हैं?'],['No.','नहीं।']]];
+/* Proof files इसी folder में रखें: ['proof1.jpg','proof2.mp4'] */
+const PROOF=[];
+/* ===== TEXT EDIT यहाँ तक ===== */
+let L=0,open='Instagram';const t=a=>a[L],app=document.getElementById('app');
+const contact=()=>`<div class="row"><a class="btn" href="${TG}" target="_blank" rel="noopener">${t(['Contact on Telegram','Telegram पर संपर्क करें'])}</a><a class="btn alt" href="${IG}" target="_blank" rel="noopener">${t(['Contact on Instagram','Instagram पर संपर्क करें'])}</a></div>`;
+const card=(h,p)=>`<div class="card"><b>${h}</b><p>${p}</p></div>`;
+function render(){
+app.innerHTML=`<h1>${t(HERO[0])}<em>${t(HERO[1])}</em></h1><p>${t(HERO[2])}</p>${contact()}
+<h2>${t(['Our <i>services</i>','हमारी <i>सेवाएँ</i>'])}</h2>${SERVICES.map(s=>card(t(s[0]),t(s[1]))).join('')}
+<h2>${t(['Choose a platform','Platform चुनें'])}</h2><div class="grid">${Object.keys(PLATFORMS).map(k=>`<button data-p="${k}" aria-pressed="${k===open}" style="${k===open?'border-color:var(--g)':''}">${k}</button>`).join('')}</div>${card(open,t(PLATFORMS[open]))}
+${PROOF.length?`<h2>${t(['Our work','हमारा काम'])}</h2>`+PROOF.map(f=>/\.(mp4|webm)$/i.test(f)?`<video src="${f}" controls style="width:100%"></video>`:`<img src="${f}" alt="Proof" style="width:100%">`).join(''):''}
+<h2>${t(['How it works','काम कैसे होता है'])}</h2>${STEPS.map(s=>`<div class="card">${t(s)}</div>`).join('')}
+<h2>${t(['Questions','सवाल-जवाब'])}</h2>${FAQ.map(q=>`<details><summary>${t(q[0])}</summary><p>${t(q[1])}</p></details>`).join('')}
+<h2>${t(['Why <i>choose</i> us','हमें <i>क्यों</i> चुनें'])}</h2>${[[['Honest advice','सच्ची सलाह'],['We tell you clearly what is possible.','क्या हो सकता है, साफ़ बताते हैं।']],[['Your privacy','आपकी privacy'],['We never ask for your password or OTP.','Password या OTP कभी नहीं माँगते।']],[['Hindi and English','हिंदी और English'],['Get help in the language you prefer.','अपनी पसंद की भाषा में मदद पाएँ।']]].map(a=>card(t(a[0]),t(a[1]))).join('')}
+<h2>${t(['Platforms we <i>serve</i>','हम किन <i>platforms</i> पर मदद करते हैं'])}</h2><div class="chips">${['Instagram','Facebook','WhatsApp','TikTok','Snapchat','Telegram','X (Twitter)'].map(n=>`<span>${n}</span>`).join('')}</div>
+${card(t(['Need something <i>else?</i>','कुछ <i>और</i> चाहिए?']),t(['Contact us to know more about other account safety help.','Account safety से जुड़ी और मदद के लिए हमसे संपर्क करें।']))}
+<h2 id="contact">${t(['Need <i>help?</i>','<i>मदद</i> चाहिए?'])}</h2><p>Telegram: @toxicxx117<br>Instagram: @_toxicxx117_</p>${contact()}`;
+document.getElementById('lang').textContent=L?'English':'हिन्दी';document.documentElement.lang=L?'hi':'en';
+document.getElementById('foot').textContent=t(['Independent service. Not affiliated with any platform. No guaranteed results.','Independent service। किसी platform से जुड़ी नहीं। Result की गारंटी नहीं।'])}
+document.getElementById('lang').onclick=()=>{L=1-L;render()};
+app.onclick=e=>{const p=e.target.dataset.p;if(p){open=p;render()}};
+render();
+const c=document.getElementById('rain'),x=c.getContext('2d'),s=16,ch='01ABCDEFGHJKLMNPRSTUVWXYZ#$%&@<>/=+*?';let d=[],w;
+function size(){w=c.width=innerWidth;c.height=innerHeight;d=Array.from({length:Math.ceil(w/s)},()=>Math.random()*c.height/s|0)}
+function draw(){x.fillStyle='rgba(4,7,4,.1)';x.fillRect(0,0,c.width,c.height);x.fillStyle='#2bff3f';x.font=s+'px monospace';d.forEach((y,i)=>{x.fillText(ch[Math.random()*ch.length|0],i*s,y*s);d[i]=y*s>c.height&&Math.random()>.975?0:y+1})}
+size();addEventListener('resize',()=>{if(innerWidth!==w)size()});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){for(let i=0;i<40;i++)draw()}else setInterval(draw,70);
+</script>
+</body>
+</html>
